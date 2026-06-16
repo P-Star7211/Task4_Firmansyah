@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2> List Expense Tracker</h2>
+    </header>
+
+    <div class="container">
+
+        <!-- FORM INPUT -->
+        <div class="card">
+            <h3>Tambah Pengeluaran</h3>
+
+            <div id="alertBox" class="alert">
+                Harap isi nama dan nominal pengeluaran!
+            </div>
+
+            <form id="expenseForm">
+
+                <label>Nama Pengeluaran</label>
+                <input
+                    type="text"
+                    id="expenseName"
+                    placeholder="Contoh: Makan Siang"
+                >
+
+                <label>Nominal / Harga (Rp)</label>
+                <input
+                    type="number"
+                    id="expenseAmount"
+                    placeholder="Contoh: 25000"
+                >
+
+                <button type="submit">
+                    Simpan Data
+                </button>
+
+            </form>
+        </div>
+
+        <!-- DAFTAR PENGELUARAN -->
+        <div class="card">
+
+            <div class="title-row">
+                <h3>Daftar Pengeluaran</h3>
+                <span id="totalExpense" class="total">
+                    Rp 0
+                </span>
+            </div>
+
+            <ul id="expenseList"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="Script/index.js"></script>
+
+</body>
+</html>
